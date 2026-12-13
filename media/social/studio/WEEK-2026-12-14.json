@@ -1,0 +1,65 @@
+{
+  "week": "2026-12-14",
+  "created": "2026-12-13T09:03:00+03:00",
+  "note": "refill, eskiler silinmedi, kalan_gun=0, son planli 2026-12-05 ertesi",
+  "slots": {
+    "IG": "11:30+03",
+    "FB": "13:15+03",
+    "TT": "19:45+03"
+  },
+  "rules": {
+    "sunday_no_facebook": true,
+    "wednesday_no_tiktok": true
+  },
+  "days": [
+    {
+      "date": "2026-12-14",
+      "theme": "Sircalli Medrese",
+      "ig": null,
+      "fb": null,
+      "tt": null
+    },
+    {
+      "date": "2026-12-15",
+      "theme": "Kubadabad Sarayi",
+      "ig": null,
+      "fb": null,
+      "tt": null
+    },
+    {
+      "date": "2026-12-16",
+      "theme": "Tinaztepe Magarasi",
+      "ig": null,
+      "fb": null,
+      "tt": null
+    },
+    {
+      "date": "2026-12-17",
+      "theme": "Kilistra",
+      "ig": null,
+      "fb": null,
+      "tt": null
+    },
+    {
+      "date": "2026-12-18",
+      "theme": "Nasreddin Hoca Aksehir",
+      "ig": null,
+      "fb": null,
+      "tt": null
+    },
+    {
+      "date": "2026-12-19",
+      "theme": "Yerkopru Selalesi",
+      "ig": null,
+      "fb": null,
+      "tt": null
+    },
+    {
+      "date": "2026-12-20",
+      "theme": "Obruk Golu",
+      "ig": null,
+      "fb": null,
+      "tt": null
+    }
+  ]
+}
